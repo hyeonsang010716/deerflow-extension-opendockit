@@ -8,6 +8,13 @@
 # runs the same host tests in both.
 set -euo pipefail
 
+# Pilot only: fail on every host but the pinned one, to see a failure that is
+# advisory only.
+if [[ "$DEERFLOW_HOST_SHA" != 67acf28bdc15a2e252708817b397e192eccd587a ]]; then
+  echo "Pilot: failing on purpose on a host that is not the pinned one." >&2
+  exit 1
+fi
+
 HOST_TESTS=(
   tests/test_file_conversion.py
   tests/test_file_conversion_cancellation.py

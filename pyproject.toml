@@ -1,6 +1,6 @@
 [project]
 name = "deerflow-extension-opendockit"
-version = "0.0.2"
+version = "0.0.4"
 description = "OpenDocKit document conversion for DeerFlow uploads: legacy Office, Hangul, OpenDocument, RTF and mail"
 readme = "README.md"
 requires-python = ">=3.12"
