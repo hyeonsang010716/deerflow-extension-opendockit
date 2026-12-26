@@ -2,6 +2,8 @@
 > [deer-flow-devops](https://github.com/deer-flow/deer-flow-devops) on GitHub Actions. Its versions
 > (0.0.x) and tags exist only here. The extension lives at
 > [deer-flow/deerflow-extension-opendockit](https://github.com/deer-flow/deerflow-extension-opendockit).
+>
+> Each tag here ends at the `release-assets` job of the release workflow.
 
 # deerflow-extension-opendockit
 
