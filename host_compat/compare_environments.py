@@ -13,7 +13,7 @@ import sys
 
 # Packages of the host that installing the extension is known to move.
 # OpenDocKit needs charset-normalizer 3.5 or later; DeerFlow locks an earlier one.
-EXPECTED_MOVES = {"charset-normalizer"}
+EXPECTED_MOVES = set()  # pilot: left empty on purpose, the release check must fail
 
 
 def packages(python: str) -> dict[str, str]:
