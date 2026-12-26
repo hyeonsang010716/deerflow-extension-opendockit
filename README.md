@@ -1,3 +1,8 @@
+> **Pilot fork, nothing is published from here.** This fork tries the optional release check of
+> [deer-flow-devops](https://github.com/deer-flow/deer-flow-devops) on GitHub Actions. Its versions
+> (0.0.x) and tags exist only here. The extension lives at
+> [deer-flow/deerflow-extension-opendockit](https://github.com/deer-flow/deerflow-extension-opendockit).
+
 # deerflow-extension-opendockit
 
 Converts uploads that DeerFlow does not read itself to Markdown with

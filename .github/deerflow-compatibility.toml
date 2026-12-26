@@ -1,0 +1,4 @@
+# Reviewed host policy for ordinary CI, version candidates and release tags.
+host_ref = "67acf28bdc15a2e252708817b397e192eccd587a"
+required_stable_refs = []
+release_check = true
